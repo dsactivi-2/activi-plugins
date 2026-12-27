@@ -1,6 +1,6 @@
 {
   "name": "skript-werkstatt",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Skripte finden, bauen und prüfen: Skript-Bibliothek mit Stick, Vorlagen, Audit-Kit Check für vorhandene Skripte und Audit-Kit Architekt für neue Automatisierungen.",
   "private": true,
   "type": "module",

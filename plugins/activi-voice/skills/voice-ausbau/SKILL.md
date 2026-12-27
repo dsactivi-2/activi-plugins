@@ -43,6 +43,9 @@ Für den eingebauten Weg:
 Fallen:
 
 - Zeitzone immer mitgeben (`Europe/Berlin`), das heutige Datum in den Prompt schreiben. Sonst bucht er „nächsten Dienstag“ falsch.
+  Im Agent Builder fehlt das Datum noch (Stand 0.1.1). V3 hat dafür die Funktion `heute` in `src/web.py`. Das Datum bei jedem Gespräch neu
+  bestimmen, nicht beim Bauen.
+- Der Ablauf der Rolle „Terminvereinbarung“ in `bauen.py` sagt „Du siehst keinen Kalender“. Mit Kalender-Werkzeug muss der Satz weg.
 - Direkt vor dem Buchen noch einmal auf frei prüfen. Zwei Anrufer können denselben Platz wollen.
 - Eigene Termin-Kennung mitgeben, damit ein wiederholter Aufruf nicht doppelt bucht.
 - Höchstens drei Vorschläge vorlesen. Datum und Uhrzeit wiederholen und bestätigen lassen, dann erst buchen.

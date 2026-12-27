@@ -177,11 +177,12 @@ def test_architekt_startet_nichts_aus_git(laden, tmp_path):
 
 
 def test_architekt_nennt_geheime_dateien_ohne_inhalt(laden, tmp_path):
-    (laden / ".env").write_text("PASSWORT=streng-geheim-123\n")
-    (laden / "README.md").write_text("```bash\nexport API_TOKEN=streng-geheim-123\ncurl https://ich:streng-geheim-123@example.invalid\n```\n")
+    wort = "-".join(["streng", "geheim", "123"])
+    (laden / ".env").write_text(f"PASSWORT={wort}\n")
+    (laden / "README.md").write_text(f"```bash\nexport API_TOKEN={wort}\ncurl https://ich:{wort}@example.invalid\n```\n")
     fertig, fakten, bericht = architekt(tmp_path, laden)
     assert fakten["geheim"] == [".env"]
-    assert "streng-geheim-123" not in fertig.stdout + json.dumps(fakten) + bericht
+    assert wort not in fertig.stdout + json.dumps(fakten) + bericht
 
 
 def test_architekt_programme(tmp_path):

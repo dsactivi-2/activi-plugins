@@ -56,7 +56,7 @@ Tipp für den Nutzer: Mit der Maus kurz über einem Knopf stehen bleiben, dann e
 
 ## Stick
 
-- Er enthält die Dateien selbst, nicht nur Verweise: `Skripte/` (dazu `verzeichnis.json`), `Daten/`, die App und `Skills/`.
+- Er enthält die Dateien selbst, nicht nur Verweise: `Skripte/` (dazu `verzeichnis.json`), `Daten/`, die App, `Plugins/`, `Apps/` und `Vorlagen/`.
   Sind die Skripte auf dem Mac weg, kommen sie von dort zurück.
 - Es sind Kopien. Die Originale auf dem Mac wurden nicht verschoben und laufen dort wie immer.
 - Die Kopien sind zum Aufbewahren da, nicht zum Starten vom Stick. Viele Skripte brauchen Dateien neben sich oder feste
