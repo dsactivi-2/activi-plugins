@@ -34,7 +34,7 @@ Mit `terminal`, die Pfade sind schon vollständig:
 ```
 
 - Der Start-Check nennt unter „Code“ die Ordner der Projekte. Das ist `ORT` in den Nachschlagedateien.
-- `pruefen.sh builder` baut drei Probe-Agenten und dauert. Mit `background=true` und `notify_on_complete=true` starten.
+- `pruefen.sh builder` baut drei Probe-Agenten und dauert. Mit `background=true` und `notify=true` starten.
 - Fehlercode 3 heißt „hier nicht prüfbar“, nicht „fehlt“. Läuft `terminal` in Docker oder auf einem anderen Rechner, gilt das Ergebnis
   nicht für diesen Mac.
 
@@ -48,6 +48,9 @@ mit `clarify` oder als normale Frage. Eine automatische Freigabe (`approvals.mod
 selbst verlangt, nicht noch einmal fragen. Ist niemand da, der antworten kann (Zeitplan, Hintergrundlauf), den Schritt lassen und melden.
 
 LiveKit-Doku: Ist der MCP-Server `livekit-docs` in diesem Profil eingerichtet, ihn nehmen, sonst `web_extract` mit `https://docs.livekit.io/llms.txt`.
+
+Werkzeuge von MCP-Servern heißen in Hermes `mcp__SERVER__WERKZEUG`, zum Beispiel `mcp__graphify__graphify_callers`. Siehst du sie nicht direkt, mit
+`tool_search` suchen.
 
 # Die drei Projekte
 

@@ -41,7 +41,7 @@ stand_holen() {
 
 # Claude Code liest direkt aus dem Stand. Deshalb wird der neue geprüft, bevor er den alten ersetzt.
 stand_erneuern() {
-    local commit ergebnis=0
+    local commit meldung ergebnis=0
     stand_holen || return 1
     if [ -d "$stand/.git" ]; then
         commit="$(git -C "$neu" rev-parse HEAD)" && git -C "$stand" fetch --quiet "$neu" main || return 1
@@ -50,8 +50,8 @@ stand_erneuern() {
             return
         fi
     fi
-    STAND="$neu" bash "$neu/programme/claude/einrichten.sh" vorpruefen < /dev/null || ergebnis=$?
-    case "$ergebnis" in 0 | 2) ;; *) echo "Der neue Stand ist beschädigt."; return 1 ;; esac
+    meldung="$(STAND="$neu" bash "$neu/programme/claude/einrichten.sh" vorpruefen 2>&1 < /dev/null)" || ergebnis=$?
+    case "$ergebnis" in 0 | 2) ;; *) echo "$meldung"; echo "Der neue Stand ist beschädigt."; return 1 ;; esac
     if [ -d "$stand/.git" ]; then
         git -C "$stand" reset --quiet --hard "$commit" && git -C "$stand" clean -fdxq
     else

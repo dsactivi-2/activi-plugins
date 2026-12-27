@@ -33,6 +33,6 @@ Prüft Skripte, die es schon gibt. Der Nutzer ist kein Entwickler: Antworte auf 
    `--ausgabe ORDNER` legt den Bericht woanders ab, `--streng` endet mit Fehlercode 1, wenn etwas rot ist. Sonst liegt er unter `~/Audit-Berichte/`.
    In den geprüften Ordner schreibt das Werkzeug nie.
 3. **Nachlesen:** `bericht.md` lesen, dann `references/check-bericht.md`: was du selbst ansehen musst, Muster für die Antwort, was geprüft wird.
-4. **Berichten** nach diesem Muster.
+4. **Berichten** nach dem Muster in `references/check-bericht.md`.
 5. **Reparieren** nach Auswahl: erst eine Kopie sichern oder Git-Stand prüfen, kleinste Änderung mit `patch`, danach erneut prüfen.
    Wie gute Skripte aussehen, steht in `skript-werkstatt:skripte-bauen`.

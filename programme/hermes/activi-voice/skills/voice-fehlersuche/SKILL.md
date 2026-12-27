@@ -27,6 +27,8 @@ Erst nachsehen, dann vermuten. Eine Ursache gilt erst als gefunden, wenn du sie 
 4. Kostenlos nachstellen, zuerst mit Tests.
 5. Beheben: im Builder mit `activi-voice:agent-builder`, in V3 mit `activi-voice:voice-v3`. Danach die Prüfliste aus `activi-voice:activi-voice`.
 6. Dem Nutzer sagen: was los war, was jetzt anders ist, was er tun muss, was noch ungeprüft ist.
+7. War die Ursache neu und steht weder in `fehlerbilder.md` noch in `erfahrungen.md`, mit `merken.py` vorschlagen. Aufruf und Regeln stehen in
+   `activi-voice:activi-voice` unter „Neues Wissen vorschlagen“.
 
 Laufende Apps des Nutzers nie beenden. Zugänge nie anzeigen, nur „gesetzt“ oder „fehlt“.
 
