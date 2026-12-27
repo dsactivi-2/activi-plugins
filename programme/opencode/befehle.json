@@ -1,0 +1,48 @@
+{
+  "activi-voice": [
+    {
+      "name": "voice-start",
+      "beschreibung": "Voice: Start-Check. Ist dieser Mac bereit, und was fehlt?",
+      "skill": "activi-voice",
+      "text": "Mach den Start-Check für Activi Voice nach dem angehängten Skill und sag mir, was fehlt."
+    },
+    {
+      "name": "voice-neu",
+      "beschreibung": "Voice: neuen Agenten für eine Firma bauen",
+      "skill": "voice-agent-bauen",
+      "text": "Bau mit mir einen neuen Voice-Agenten nach dem angehängten Skill. Frag mich nur, was noch fehlt."
+    },
+    {
+      "name": "voice-fehler",
+      "beschreibung": "Voice: Fehler finden, wenn ein Agent oder eine App nicht tut, was sie soll",
+      "skill": "voice-fehlersuche",
+      "text": "Finde den Fehler nach dem angehängten Skill. Steht unten nicht, was los ist, frag mich zuerst danach."
+    }
+  ],
+  "skript-werkstatt": [
+    {
+      "name": "skript-suchen",
+      "beschreibung": "Skripte: ein Skript auf diesem Mac finden",
+      "skill": "skript-bibliothek",
+      "text": "Such mir nach dem angehängten Skill ein Skript. Steht unten nicht, was es tun soll, frag mich zuerst danach."
+    },
+    {
+      "name": "skript-neu",
+      "beschreibung": "Skripte: ein neues Skript bauen oder eines verbessern",
+      "skill": "skripte-bauen",
+      "text": "Bau mir nach dem angehängten Skill ein Skript. Steht unten nicht, was es tun soll, frag mich zuerst danach."
+    },
+    {
+      "name": "skripte-pruefen",
+      "beschreibung": "Skripte: vorhandene Skripte auf Fehler und Gefahren prüfen",
+      "skill": "audit-kit-check",
+      "text": "Prüf nach dem angehängten Skill die Skripte. Steht unten kein Ordner und kein Skript, frag mich zuerst danach."
+    },
+    {
+      "name": "automatisieren",
+      "beschreibung": "Skripte: Projektordner oder Programm ansehen und Automatisierungen vorschlagen",
+      "skill": "audit-kit-architekt",
+      "text": "Schau dir nach dem angehängten Skill an, was sich automatisieren lässt. Steht unten kein Ordner und kein Programm, frag mich zuerst danach."
+    }
+  ]
+}

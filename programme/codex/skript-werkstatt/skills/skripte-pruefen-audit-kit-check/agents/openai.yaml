@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit-Kit Check"
+  short_description: "Prüft vorhandene Skripte und schreibt einen Bericht"
+  default_prompt: "Prüf mit $skript-werkstatt:skripte-pruefen-audit-kit-check die Skripte in einem Ordner. Frag mich nach dem Ordner."

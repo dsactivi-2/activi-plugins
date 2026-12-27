@@ -1,0 +1,34 @@
+{
+  "activi-voice": {
+    "scripts/start-check.sh": "scripts/start-check.sh",
+    "scripts/code-holen.sh": "scripts/code-holen.sh",
+    "scripts/pruefen.sh": "scripts/pruefen.sh",
+    "scripts/orte.sh": "scripts/orte.sh",
+    "scripts/probe-agent.py": "scripts/probe-agent.py",
+    "scripts/angaben-beispiel.json": "assets/angaben-beispiel.json",
+    "shared/erfahrungen.md": "wissen/voice/alle/erfahrungen.md",
+    "skills/activi-agent-builder-aendern/references/agent-builder.md": ["wissen/voice/agent-builder/aufbau.md", "wissen/voice/agent-builder/entscheidungen.md"],
+    "skills/activi-voice-v3-aendern/references/voice-v3.md": ["wissen/voice/voice-v3/aufbau.md", "wissen/voice/voice-v3/entscheidungen.md"],
+    "skills/activi-voice-ing-avi-bauen/references/avi.md": ["wissen/voice/avi/aufbau.md", "wissen/voice/avi/entscheidungen.md"],
+    "skills/voice-agent-fuer-firma-bauen/references/firmen-agent.md": "wissen/voice/alle/firmen-agent.md",
+    "skills/voice-agent-erweitern-kalender-telefon-crm/references/ausbau.md": "wissen/voice/alle/ausbau.md",
+    "skills/voice-agent-erweitern-kalender-telefon-crm/references/kalender.md": "wissen/voice/alle/kalender.md",
+    "skills/voice-agent-erweitern-kalender-telefon-crm/references/telefon.md": "wissen/voice/alle/telefon.md",
+    "skills/voice-fehler-finden-und-beheben/references/fehlerbilder.md": "wissen/voice/alle/fehlerbilder.md",
+    "scripts/merken.py": "wissen/merken.py"
+  },
+  "skript-werkstatt": {
+    "scripts/skripte-mcp.sh": "scripts/skripte-mcp.sh",
+    "skills/skripte-pruefen-audit-kit-check/scripts/check.py": "scripts/check.py",
+    "skills/skripte-pruefen-audit-kit-check/references/check-bericht.md": "wissen/skripte/audit-kit/check-bericht.md",
+    "skills/automatisierung-vorschlagen-audit-kit-architekt/scripts/analyse.py": "scripts/analyse.py",
+    "skills/automatisierung-vorschlagen-audit-kit-architekt/scripts/verlauf.py": "scripts/verlauf.py",
+    "skills/automatisierung-vorschlagen-audit-kit-architekt/references/vorschlaege.md": "wissen/skripte/audit-kit/vorschlaege.md",
+    "skills/skripte-schreiben-und-verbessern/assets/vorlage.sh": "assets/vorlage.sh",
+    "skills/skripte-schreiben-und-verbessern/assets/vorlage.py": "assets/vorlage.py",
+    "skills/skripte-schreiben-und-verbessern/references/skript-regeln.md": "wissen/skripte/alle/skript-regeln.md",
+    "skills/skripte-suchen-bibliothek-und-stick/references/knoepfe.md": "wissen/skripte/skript-bibliothek/knoepfe.md",
+    "skills/skripte-suchen-bibliothek-und-stick/references/stick.md": ["wissen/skripte/skript-bibliothek/stick.md", "wissen/skripte/skript-bibliothek/entscheidungen.md"],
+    "scripts/merken.py": "wissen/merken.py"
+  }
+}

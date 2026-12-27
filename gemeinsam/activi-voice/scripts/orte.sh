@@ -12,8 +12,9 @@ avi_ort="${AVI_QUELLE:-$HOME/Projects/Activi-Voice-Ing}"
 export builder_ort v3_ort avi_ort
 
 # In der Sandbox sind Internet, Schlüsselbund und Zwischenspeicher gesperrt. Dann sähe alles „fehlend“ aus, obwohl es da ist.
+# CODEX_SANDBOX_NETWORK_DISABLED zählt nicht: Codex setzt es auch bei Befehlen, die mit Freigabe außerhalb der Sandbox laufen.
 nicht_abgeschottet() {
-    if [ -n "${CODEX_SANDBOX:-}${CODEX_SANDBOX_NETWORK_DISABLED:-}${SANDBOX_RUNTIME:-}" ]; then
+    if [ -n "${CODEX_SANDBOX:-}${SANDBOX_RUNTIME:-}" ]; then
         echo "NICHT PRÜFBAR: Dieses Skript läuft gerade in einer Sandbox, ohne Internet und Anmeldungen. Das heißt nicht, dass etwas fehlt." >&2
         echo "Bitte mit Freigabe außerhalb der Sandbox starten." >&2
         exit 3

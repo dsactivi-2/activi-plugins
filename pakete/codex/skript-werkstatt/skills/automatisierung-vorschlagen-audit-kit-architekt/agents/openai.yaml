@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit-Kit Architekt"
+  short_description: "Schlägt vor, was sich automatisieren lässt"
+  default_prompt: "Schau dir mit $skript-werkstatt:automatisierung-vorschlagen-audit-kit-architekt meinen Projektordner an und schlag Skripte vor."

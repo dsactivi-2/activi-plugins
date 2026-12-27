@@ -65,7 +65,7 @@ def test_eine_version_und_gemeinsame_dateien_gleich():
 
 
 def test_fakten_nennen_keine_programm_eigenheiten():
-    for datei in WURZEL.glob("gemeinsam/*/fakten/*.md"):
+    for datei in WURZEL.glob("wissen/*/*/*.md"):
         text = datei.read_text("utf-8")
         assert not re.search(r"CLAUDE_|HERMES_|\bSkill `|mcp__|SKILL\.md", text), datei.name
 
@@ -149,6 +149,26 @@ def test_einrichten_meldet_fehler_und_laesst_alte_skills(repo):
     assert richte_ein(repo).returncode == 0 and not alt.exists()
 
 
+def test_kaputtes_update_laesst_den_alten_stand_stehen(repo):
+    stand = repo.parent / "home/.local/share/activi-plugins/stand"
+    assert richte_ein(repo).returncode == 0
+    vorher = lauf("git", "-C", stand, "rev-parse", "HEAD").stdout
+    (repo / "programme/claude/einrichten.sh").write_text('[ "$1" != vorpruefen ]\n')
+    commit(repo)
+    fertig = richte_ein(repo)
+    assert fertig.returncode == 1 and "beschädigt" in fertig.stdout and "Nichts geändert" in fertig.stdout
+    assert lauf("git", "-C", stand, "rev-parse", "HEAD").stdout == vorher
+    assert "vorpruefen" not in (stand / "programme/claude/einrichten.sh").read_text()
+    assert [d.name for d in stand.parent.iterdir()] == ["stand"]
+
+
+def test_entfernen_ohne_festen_stand(repo):
+    """Wer nur Version 1.0.1 hat, kann sie auch entfernen."""
+    fertig = richte_ein(repo, "--entfernen")
+    assert fertig.returncode == 0 and "Entfernt: claude opencode hermes" in fertig.stdout, fertig.stdout
+    assert not list((repo.parent / "home/.local/share/activi-plugins").iterdir())
+
+
 # --- Audit-Kit Check
 
 
@@ -169,6 +189,18 @@ def test_check_verraet_keine_zugangsdaten(laden, tmp_path):
     key = re.search(r"ghp_\w+", (laden / "schluessel.py").read_text())[0]
     fertig, ergebnis, bericht = check(laden, tmp_path)
     assert key not in fertig.stdout + fertig.stderr + bericht + json.dumps(ergebnis)
+
+
+def test_check_nennt_alle_zeilen_eines_schluessels(tmp_path):
+    ordner = tmp_path / "o"
+    ordner.mkdir()
+    kern = "\n".join("aB3dE6gH9jK2mN5pQ8sT1vW4yZ7" * 2 + str(n) for n in range(4))
+    strich = "-" * 5
+    (ordner / "a.sh").write_text(f"#!/bin/bash\n# Text.\nS='{strich}BEGIN RSA PRIVATE KEY{strich}\n{kern}\n{strich}END RSA PRIVATE KEY{strich}'\n")
+    _, _, bericht = check(ordner, tmp_path)
+    assert "bis Zeile 8" in bericht
+    python(CHECK, ordner, "--ausgabe", tmp_path / "ohne", env={"PATH": "/usr/bin:/bin", "HOME": str(tmp_path)})
+    assert "bis Zeile 8" in (tmp_path / "ohne/bericht.md").read_text()
 
 
 def test_check_ohne_hilfsprogramme(laden, tmp_path):
@@ -340,6 +372,12 @@ def test_code_holen_vom_stick_ueberschreibt_nichts(tmp_path):
 def test_voice_skripte_melden_sandbox_statt_fehlt(aufruf, tmp_path):
     fertig = lauf("/bin/bash", VOICE / aufruf[0], *aufruf[1:], env={"HOME": str(tmp_path), "PATH": "/usr/bin:/bin", "CODEX_SANDBOX": "seatbelt"})
     assert fertig.returncode == 3 and "NICHT PRÜFBAR" in fertig.stderr and "FEHLT" not in fertig.stdout
+
+
+def test_freigegebener_codex_befehl_gilt_nicht_als_abgeschottet(tmp_path):
+    umgebung = {"HOME": str(tmp_path), "PATH": "/usr/bin:/bin", "CODEX_SANDBOX_NETWORK_DISABLED": "1"}
+    fertig = lauf("/bin/bash", VOICE / "start-check.sh", env=umgebung)
+    assert fertig.returncode != 3 and "NICHT PRÜFBAR" not in fertig.stderr
 
 
 def test_ordner_ohne_schreibrecht_gilt_nicht_als_fehlend(tmp_path):

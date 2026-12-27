@@ -1,0 +1,70 @@
+{
+  "kennung": "activi-voice 2.0.0 239b1031bf04",
+  "id": "activi-voice",
+  "version": "2.0.0",
+  "skills": [
+    {
+      "id": "activi-voice",
+      "beschreibung": "Einstieg in die drei Voice-Projekte Activi Agent Builder, Activi Voice V3 und A.V.I. – was wofür da ist, Start-Check, Code holen, Regeln, Prüfliste vor „fertig“. Zuerst laden, wenn an einem dieser Projekte gebaut, etwas repariert oder erklärt werden soll, oder wenn der Nutzer „Activi Voice“ sagt und unklar ist, welches Projekt gemeint ist.",
+      "datei": "./skills/activi-voice/SKILL.md",
+      "sha256": "6e7d98aabee7f50517677c3ab52805f1f0fa04935039e107116f7212b3c8661e"
+    },
+    {
+      "id": "agent-builder",
+      "beschreibung": "Wie der Activi Agent Builder gebaut ist und wie man ihn ändert, erweitert, prüft und als Mac-App neu baut, mit allen Shell-Befehlen. Verwenden bei Arbeiten am Agent Builder selbst, zum Beispiel neue Funktion, neue Version oder Neubau auf einem anderen Mac. Tut er nicht, was er soll, zuerst voice-fehlersuche. Um nur einen Agenten für eine Firma zu bauen, voice-agent-bauen nehmen.",
+      "datei": "./skills/agent-builder/SKILL.md",
+      "sha256": "0b0ff327e41c6f6da42377be438f3f068445ff9172a8d80a03d8f6f38e38698d"
+    },
+    {
+      "id": "avi",
+      "beschreibung": "Bauanleitung für A.V.I. (Activi Voice Ing), den geplanten Voice-Agent-Builder mit Web-Dashboard, der bisher nur aus Plänen besteht – Reihenfolge, Befehle, Korrekturen am Plan und Prüfungen. Verwenden, wenn an A.V.I., Activi Voice Ing oder dessen Dashboard gebaut oder geplant wird.",
+      "datei": "./skills/avi/SKILL.md",
+      "sha256": "b490cad47c8dd544c121a380356fb782bbdc94622211ab452f217b2462723a70"
+    },
+    {
+      "id": "voice-agent-bauen",
+      "beschreibung": "Baut für eine Firma einen fertigen LiveKit-Voice-Agenten ohne eigenen Code – fragt Firma, Aufgabe, Richtung, Sprache, Angebot und Stimme ab und nutzt den Activi Agent Builder. Verwenden bei „bau mir einen Voice-Agenten“, „neuer Telefon-Agent für Firma X“ oder „Agent, der Äpfel verkauft“. Nicht für Arbeiten am Builder selbst (agent-builder).",
+      "datei": "./skills/voice-agent-bauen/SKILL.md",
+      "sha256": "8d849ed3cb1a4f47695298e9bc3139eab7dcd658d4d748c9dba6133916f9ebc1"
+    },
+    {
+      "id": "voice-ausbau",
+      "beschreibung": "Ausbau-Plan für LiveKit-Voice-Agenten – Google Kalender, Telefonnummer und SIP, Weiterleitung an Menschen, Anrufbeantworter, CRM, E-Mail, MCP, Wissen aus Dateien, Aufnahmen, Testanrufer, Kosten – mit Reihenfolge, Doku-Links und Fallen. Verwenden bei „was können wir noch einbauen“, „Agent soll Termine buchen“, „Agent soll telefonieren“ oder beim Bau der nächsten Stufe.",
+      "datei": "./skills/voice-ausbau/SKILL.md",
+      "sha256": "a50ab4fdef4fbe4c8f760d64d06a79cd1cec42c1e3fabe48450b0ac24ec0c973"
+    },
+    {
+      "id": "voice-fehlersuche",
+      "beschreibung": "Findet Fehler bei Voice-Agenten und in Activi Agent Builder und Activi Voice V3 – stumm, stottert, hört sich selbst, legt zu früh auf, Guthaben leer, Key abgelehnt, App startet nicht, Agent online antwortet nicht. Verwenden, wenn ein Agent oder eine dieser Apps nicht tut, was sie soll.",
+      "datei": "./skills/voice-fehlersuche/SKILL.md",
+      "sha256": "cbf4eca991910f465bf4a88f0ceb02cd2c94d994f1ca27ba83b12e03168d5e63"
+    },
+    {
+      "id": "voice-v3",
+      "beschreibung": "Wie Activi Voice V3 gebaut ist, die Mac-App zum Vorführen von Voice-Agenten mit GPT Live, und wie man sie startet, prüft, ändert und neu baut, mit allen Shell-Befehlen. Verwenden, wenn Activi Voice V3 beziehungsweise die Voice-Demo geändert, erweitert oder neu gebaut werden soll. Tut sie nicht, was sie soll, zuerst voice-fehlersuche.",
+      "datei": "./skills/voice-v3/SKILL.md",
+      "sha256": "d6ed9e8f42a9cb69ddfd87ffaf53fbeb1db5084d85a4e1a9b410e84789f3a5df"
+    }
+  ],
+  "befehle": [
+    {
+      "name": "voice-start",
+      "beschreibung": "Voice: Start-Check. Ist dieser Mac bereit, und was fehlt?",
+      "skill": "activi-voice",
+      "text": "Mach den Start-Check für Activi Voice nach dem angehängten Skill und sag mir, was fehlt."
+    },
+    {
+      "name": "voice-neu",
+      "beschreibung": "Voice: neuen Agenten für eine Firma bauen",
+      "skill": "voice-agent-bauen",
+      "text": "Bau mit mir einen neuen Voice-Agenten nach dem angehängten Skill. Frag mich nur, was noch fehlt."
+    },
+    {
+      "name": "voice-fehler",
+      "beschreibung": "Voice: Fehler finden, wenn ein Agent oder eine App nicht tut, was sie soll",
+      "skill": "voice-fehlersuche",
+      "text": "Finde den Fehler nach dem angehängten Skill. Steht unten nicht, was los ist, frag mich zuerst danach."
+    }
+  ],
+  "mcp": []
+}

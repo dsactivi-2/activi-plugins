@@ -1,0 +1,40 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "skript-werkstatt",
+  "version": "2.0.0",
+  "description": "Skripte finden, bauen und prüfen: Skript-Bibliothek mit Stick, Vorlagen, Audit-Kit Check für vorhandene Skripte und Audit-Kit Architekt für neue Automatisierungen.",
+  "author": {
+    "name": "Activi"
+  },
+  "keywords": [
+    "skripte",
+    "audit",
+    "automatisierung",
+    "macos"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Skript-Werkstatt",
+        "shortDescription": "Skripte finden, prüfen, bauen",
+        "longDescription": "Skripte finden, bauen und prüfen: Skript-Bibliothek mit Stick, Vorlagen, Audit-Kit Check für vorhandene Skripte und Audit-Kit Architekt für neue Automatisierungen.",
+        "developerName": "Activi",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "defaultPrompt": [
+          "Such mir ein Skript. Frag mich, was es tun soll.",
+          "Prüf die Skripte in einem Ordner auf Fehler und Gefahren. Frag mich nach dem Ordner.",
+          "Schau dir meinen Projektordner an und schlag vor, was sich automatisieren lässt."
+        ],
+        "brandColor": "#0F766E",
+        "composerIcon": "./assets/logo.png",
+        "composerIconDark": "./assets/logo-dark.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo-dark.png"
+      }
+    }
+  }
+}

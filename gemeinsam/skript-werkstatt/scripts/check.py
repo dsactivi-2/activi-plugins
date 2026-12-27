@@ -263,13 +263,17 @@ def zugangsdaten(skripte: list[tuple[Path, str]], basis: Path, cwd: str):
         raise RuntimeError("gitleaks ist fehlgeschlagen")
     for f in json.loads(bericht.read_text() or "[]"):
         ort = basis / Path(f["File"]).resolve().relative_to(kopien.resolve())
-        yield ort, ("rot", "zugangsdaten", f["StartLine"], f"Mögliche Zugangsdaten im Skript ({f['RuleID']}).", besser)
+        bis = f" bis Zeile {f['EndLine']}" if f["EndLine"] > f["StartLine"] else ""
+        yield ort, ("rot", "zugangsdaten", f["StartLine"], f"Mögliche Zugangsdaten im Skript{bis} ({f['RuleID']}).", besser)
 
 
 def zugangsdaten_einfach(text: str):
-    for nummer, zeile in enumerate(text.splitlines(), 1):
+    zeilen = text.splitlines()
+    for nummer, zeile in enumerate(zeilen, 1):
         if GEHEIM.search(zeile[:4000]):
-            yield "rot", "zugangsdaten", nummer, "Mögliche Zugangsdaten im Skript.", "Aus der Datei nehmen und beim Anbieter erneuern."
+            ende = next((n for n, z in enumerate(zeilen[nummer - 1 :], nummer) if "-----END" in z), nummer) if "-----BEGIN" in zeile else nummer
+            bis = f" bis Zeile {ende}" if ende > nummer else ""
+            yield "rot", "zugangsdaten", nummer, f"Mögliche Zugangsdaten im Skript{bis}.", "Aus der Datei nehmen und beim Anbieter erneuern."
 
 
 def kopfzeile(datei: Path) -> str:

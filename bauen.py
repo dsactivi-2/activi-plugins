@@ -7,8 +7,10 @@ Aufruf: uv run bauen.py              baut alles neu
 
 Je Programm unter programme/<programm>/:
   <plugin>/...    eigene Dateien, landen unverändert im Paket. In Textdateien fügt eine Zeile
-                  [[einfuegen:fakten/regeln.md]] die gemeinsame Datei ein.
-  kopien.json     {"<plugin>": {"Ziel im Paket": "Datei unter gemeinsam/<plugin>/"}}
+                  [[einfuegen:wissen/voice/alle/regeln.md]] die gemeinsame Datei ein.
+  kopien.json     {"<plugin>": {"Ziel im Paket": "Datei"}}
+                  Mehrere Dateien als Liste werden zu einer zusammengefügt.
+                  Datei: unter gemeinsam/<plugin>/ oder unter wissen/, dort nur aus dem Bereich des Plugins (plugins.json: "wissen")
   paket.py        dateien(quelle, plugin, paket) -> {Pfad im Paket: Text}   Manifeste je Plugin, läuft nach dem Kopieren
                   wurzel(quelle) -> {Pfad im Repo: Text}                    Katalogdateien, die ganz oben liegen müssen
 """
@@ -49,13 +51,25 @@ def innerhalb(wurzel: Path, teil: str) -> Path:
     return ziel
 
 
-def kopiere(quelle: Path, ziel: Path, gemeinsam: Path) -> None:
+def finde_quelle(plugin: dict, teil: str) -> Path:
+    """Gemeinsame Datei eines Plugins. Wissen gibt es nur aus dem eigenen Bereich, damit kein Agent lädt, was er nicht braucht."""
+    if not teil.startswith("wissen/"):
+        return innerhalb(HIER / "gemeinsam" / plugin["name"], teil)
+    if teil in ("wissen/merken.py", "wissen/neues-vorschlagen.md"):
+        return HIER / teil
+    bereich = f"wissen/{plugin['wissen']}/"
+    if not teil.startswith(bereich):
+        raise Baufehler(f"{plugin['name']} darf nur Wissen aus „{plugin['wissen']}“ mitbringen: {teil}")
+    return innerhalb(HIER / bereich, teil.removeprefix(bereich))
+
+
+def kopiere(quelle: Path, ziel: Path, plugin: dict) -> None:
     if quelle.is_symlink() or not quelle.is_file():
         raise Baufehler(f"Fehlt oder ist nur ein Verweis: {quelle.relative_to(HIER)}")
     rechte = 0o755 if quelle.stat().st_mode & 0o100 else 0o644
     if quelle.suffix not in TEXT:
         return schreibe(ziel, quelle.read_bytes(), rechte)
-    text = EINFUEGEN.sub(lambda m: innerhalb(gemeinsam, m[1]).read_text("utf-8").rstrip("\n"), quelle.read_text("utf-8"))
+    text = EINFUEGEN.sub(lambda m: finde_quelle(plugin, m[1]).read_text("utf-8").rstrip("\n"), quelle.read_text("utf-8"))
     return schreibe(ziel, text, rechte)
 
 
@@ -108,13 +122,17 @@ def baue(programm: str, ziel: Path) -> None:
     kopien = json.loads((ordner / "kopien.json").read_text("utf-8"))
     for plugin in quelle["plugins"]:
         name = plugin["name"]
-        paket, gemeinsam = ziel / "pakete" / programm / name, HIER / "gemeinsam" / name
+        paket = ziel / "pakete" / programm / name
         for datei in sorted((ordner / name).rglob("*")):
             if datei.is_dir() or MUELL & set(datei.parts):
                 continue
-            kopiere(datei, paket / datei.relative_to(ordner / name), gemeinsam)
+            kopiere(datei, paket / datei.relative_to(ordner / name), plugin)
         for wohin, woher in kopien.get(name, {}).items():
-            kopiere(innerhalb(gemeinsam, woher), innerhalb(paket, wohin), gemeinsam)
+            if isinstance(woher, str):
+                kopiere(finde_quelle(plugin, woher), innerhalb(paket, wohin), plugin)
+            else:
+                texte = [finde_quelle(plugin, w).read_text("utf-8").strip("\n") for w in woher]
+                schreibe(innerhalb(paket, wohin), "\n\n".join(texte) + "\n")
         for wohin, text in eigenes.dateien(quelle, plugin, paket).items():
             schreibe(innerhalb(paket, wohin), text)
         pruefe_paket(paket)

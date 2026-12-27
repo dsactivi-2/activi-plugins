@@ -1,0 +1,4 @@
+interface:
+  display_name: "A.V.I. bauen"
+  short_description: "Stand prüfen und die nächste Stufe von A.V.I. bauen"
+  default_prompt: "Prüf mit $activi-voice:activi-voice-ing-avi-bauen den Stand von A.V.I. und schlag den nächsten Schritt vor."

@@ -1,0 +1,17 @@
+[
+  { "satz": "Mach den Start-Check für Activi Voice und sag mir, was fehlt.", "skill": "activi-voice:activi-voice" },
+  { "satz": "Welche Voice-Projekte habe ich und wofür ist welches?", "skill": "activi-voice:activi-voice" },
+  { "satz": "Bau mir einen Telefon-Agenten für einen Obsthof, der Äpfel verkauft.", "skill": "activi-voice:voice-agent-bauen" },
+  { "satz": "Im Agent Builder fehlt im Formular ein Feld für Öffnungszeiten. Bau das ein.", "skill": "activi-voice:agent-builder" },
+  { "satz": "Lass uns mit dem Dashboard von A.V.I. weitermachen.", "skill": "activi-voice:avi" },
+  { "satz": "Ich will in Voice V3 die Gespräche auf fünf Minuten verlängern.", "skill": "activi-voice:voice-v3" },
+  { "satz": "Mein Voice-Agent bleibt stumm, obwohl ich spreche.", "skill": "activi-voice:voice-fehlersuche" },
+  { "satz": "Der Agent Builder startet nicht mehr.", "skill": "activi-voice:voice-fehlersuche" },
+  { "satz": "Der Agent soll Termine in meinen Google Kalender eintragen.", "skill": "activi-voice:voice-ausbau" },
+  { "satz": "Such mir ein Skript, das die Datenbank sichert.", "skill": "skript-werkstatt:skript-bibliothek" },
+  { "satz": "Was passiert, wenn ich in der Skript-Bibliothek auf Löschen drücke?", "skill": "skript-werkstatt:skript-bibliothek" },
+  { "satz": "Schreib mir ein Skript, das Rechnungen nach Monat sortiert.", "skill": "skript-werkstatt:skripte-bauen" },
+  { "satz": "Ist dieses Skript gefährlich?", "skill": "skript-werkstatt:audit-kit-check" },
+  { "satz": "Hier ist mein Projektordner, lass das Audit rüberlaufen und sag mir, was sich automatisieren lässt.", "skill": "skript-werkstatt:audit-kit-architekt" },
+  { "satz": "Wie wird das Wetter morgen in Bremen?", "skill": null }
+]

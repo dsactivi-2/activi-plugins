@@ -1,0 +1,32 @@
+{
+  "name": "activi-plugins",
+  "interface": {
+    "displayName": "Activi"
+  },
+  "plugins": [
+    {
+      "name": "activi-voice",
+      "source": {
+        "source": "local",
+        "path": "./pakete/codex/activi-voice"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "skript-werkstatt",
+      "source": {
+        "source": "local",
+        "path": "./pakete/codex/skript-werkstatt"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

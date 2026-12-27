@@ -7,7 +7,7 @@ Sprache mit dem Nutzer: Deutsch, einfach, kurz. Er ist kein Entwickler und bedie
 | Ort | Inhalt | Von Hand ändern? |
 |---|---|---|
 | `plugins.json` | Version, Namen, Beschreibungen, Startsätze | ja |
-| `gemeinsam/<plugin>/fakten/` | Sachwissen ohne Eigenheiten eines Programms | ja |
+| `wissen/<bereich>/<projekt>/` | gemeinsames Wissen aller Agenten, nach Projekt getrennt: Aufbau, Entscheidungen, Fallen. Regeln: `wissen/README.md` | nur mit dem Ja des Nutzers, siehe `wissen/PFLEGE.md` |
 | `gemeinsam/<plugin>/scripts/`, `assets/` | Prüfskripte und Vorlagen für alle | ja |
 | `programme/<programm>/` | was nur dieses Programm betrifft: Skills, Befehle, Manifeste (`paket.py`), Auswahl (`kopien.json`), `einrichten.sh`, Tests | ja |
 | `pakete/<programm>/<plugin>/` | fertige Plugins | **nie**, `bauen.py` erzeugt sie |
@@ -17,7 +17,7 @@ Programme: `claude`, `codex`, `hermes`, `opencode`. Das Format von `programme/` 
 
 ## Regeln
 
-- **Fakten einmal, Bedienung je Programm.** Ein Fakt steht nur in `gemeinsam/`. Werkzeugnamen, Pfadvariablen, Freigaben und Verweise auf
+- **Fakten einmal, Bedienung je Programm.** Ein Fakt steht nur in `wissen/`, an genau einer Stelle. Werkzeugnamen, Pfadvariablen, Freigaben und Verweise auf
   andere Skills stehen nur in `programme/`.
 - In Fakten steht nur, was geprüft ist, bei Modellen und Preisen mit Datum.
 - Shell läuft mit bash 3.2, Python-Skripte nur mit Standardbibliothek. Skripte laufen aus jedem Ordner und schreiben nie ins Plugin.
@@ -32,7 +32,8 @@ Programme: `claude`, `codex`, `hermes`, `opencode`. Das Format von `programme/` 
 `einrichten.command` holt den letzten gespeicherten Stand nach `~/.local/share/activi-plugins/stand` und ruft von dort je Programm
 `programme/<programm>/einrichten.sh installieren|pruefen|entfernen` auf, mit `STAND` in der Umgebung.
 Fehlercodes: 0 gut, 1 Fehler, 2 Programm nicht installiert. Der Einrichter ersetzt und löscht nur, was von hier stammt, prüft am Ende
-nach, ob beide Plugins in der richtigen Version da sind, und startet oder beendet keine Programme.
+nach, ob beide Plugins in der richtigen Version da sind, und startet oder beendet keine Programme. Was der Nutzer ausgeschaltet hat, bleibt aus.
+Claude Code liest direkt aus `stand`. Deshalb wird ein neuer Stand zuerst nebenan geholt und mit `programme/claude/einrichten.sh vorpruefen` geprüft.
 
 ## Ändern und veröffentlichen
 
@@ -45,7 +46,11 @@ nach, ob beide Plugins in der richtigen Version da sind, und startet oder beende
    gitleaks git --staged --redact
    ```
 
+   Der Typcheck für OpenCode läuft nur, wenn `OPENCODE_TYPEN` auf einen Ordner mit `typescript` und `@opencode/plugin` zeigt, sonst wird er
+   übersprungen (siehe `programme/opencode/test_opencode.py`).
+
 3. Commit, `./einrichten.command`, Programme neu starten. Den Stick frischt `app/stick.sh` in der Skript-Bibliothek auf.
 
-Eigene Erfahrungen der Agenten sammeln sich in `~/.local/share/activi-plugins/erfahrungen.md`. Geprüftes davon beim nächsten Bau nach
-`gemeinsam/activi-voice/fakten/erfahrungen.md` übernehmen.
+Neues Wissen schlagen Agenten mit `merken.py` vor. Es wartet in `~/.local/share/activi-plugins/eingang/`, bis der Nutzer es nach `wissen/PFLEGE.md` freigibt.
+
+Vor Änderungen am Code zeigt der MCP-Server `graphify` (`dsactivi-2/activi-plugins`), was daran hängt. Er kennt nur den Stand auf GitHub (`commitSha`).

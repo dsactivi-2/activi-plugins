@@ -1,0 +1,20 @@
+[
+  { "satz": "Mach den Start-Check für Activi Voice und sag mir, was fehlt.", "skill": "agent-builder-v3-avi-aendern-und-start-check" },
+  { "satz": "Bau in den Activi Agent Builder ein neues Feld für die Öffnungszeiten ein.", "skill": "agent-builder-v3-avi-aendern-und-start-check" },
+  { "satz": "Wie weit ist A.V.I. und was wäre der nächste Schritt?", "skill": "agent-builder-v3-avi-aendern-und-start-check" },
+  { "satz": "Bau die App Activi Voice V3 neu, ich habe einen neuen Mac.", "skill": "agent-builder-v3-avi-aendern-und-start-check" },
+  { "satz": "Bau mir einen Voice-Agenten für den Obsthof Müller, er soll Äpfel verkaufen.", "skill": "voice-agent-fuer-firma-bauen" },
+  { "satz": "Ich brauche einen Telefon-Agenten für eine Zahnarztpraxis, der Anrufe annimmt.", "skill": "voice-agent-fuer-firma-bauen" },
+  { "satz": "Mein Voice-Agent soll Termine im Google Kalender buchen. Wie geht das?", "skill": "voice-agent-erweitern-kalender-telefon-crm" },
+  { "satz": "Was können wir in unsere Voice-Agenten als Nächstes noch einbauen?", "skill": "voice-agent-erweitern-kalender-telefon-crm" },
+  { "satz": "Lina bleibt im Gespräch stumm, woran liegt das?", "skill": "voice-fehler-finden-und-beheben" },
+  { "satz": "Der Activi Agent Builder startet nicht mehr.", "skill": "voice-fehler-finden-und-beheben" },
+  { "satz": "Such mir ein Skript, das Rechnungen sortiert.", "skill": "skripte-suchen-und-bibliothek-erklaeren" },
+  { "satz": "Was passiert, wenn ich in der Skript-Bibliothek auf Löschen drücke?", "skill": "skripte-suchen-und-bibliothek-erklaeren" },
+  { "satz": "Schreib mir ein Skript, das meine Screenshots nach Monat sortiert.", "skill": "skripte-schreiben-und-verbessern" },
+  { "satz": "Prüf die Skripte im Ordner ~/Skripte, ob etwas Gefährliches dabei ist.", "skill": "skripte-pruefen-audit-kit-check" },
+  { "satz": "Hier ist mein Projektordner ~/Projekte/Laden. Was kann ich da automatisieren?", "skill": "automatisierung-vorschlagen-audit-kit-architekt" },
+  { "satz": "Welche Skripte würden sich für mein Projekt in ~/Projekte/Laden lohnen?", "skill": "automatisierung-vorschlagen-audit-kit-architekt" },
+  { "satz": "Wie lange muss ein Ei kochen, damit es weich bleibt?", "skill": null },
+  { "satz": "Übersetze mir bitte „Guten Morgen, wie geht es dir?“ ins Spanische.", "skill": null }
+]
