@@ -1,16 +1,36 @@
 {
-  "version": "1.0.1",
+  "version": "2.0.0",
+  "marktplatz": "activi-plugins",
+  "beschreibung": "Voice-Agenten bauen und Skripte in Ordnung halten",
+  "autor": { "name": "Activi" },
+  "repo": "https://github.com/dsactivi-2/activi-plugins",
   "plugins": [
     {
       "name": "activi-voice",
-      "beschreibung": "Bauen, prüfen und erweitern: Activi Agent Builder, Activi Voice V3 und A.V.I. Mit Start-Check, Befehlen, Fehlersuche und Ausbau-Plan für LiveKit-Voice-Agenten.",
-      "worte": ["voice", "livekit", "gpt-live", "telefon", "agent"]
+      "anzeigename": "Activi Voice",
+      "kurz": "Voice-Agenten bauen und prüfen",
+      "beschreibung": "Bauen, prüfen und erweitern: Activi Agent Builder, Activi Voice V3 und A.V.I. Mit Start-Check, Fehlersuche und Ausbau-Plan für LiveKit-Voice-Agenten.",
+      "worte": ["voice", "livekit", "gpt-live", "telefon", "agent"],
+      "farbe": "#2563EB",
+      "startsaetze": [
+        "Mach den Start-Check für Activi Voice und sag mir, was fehlt.",
+        "Bau mir einen Voice-Agenten für eine Firma. Frag mich, was du wissen musst.",
+        "Mein Voice-Agent macht nicht, was er soll. Finde den Fehler."
+      ]
     },
     {
       "name": "skript-werkstatt",
+      "anzeigename": "Skript-Werkstatt",
+      "kurz": "Skripte finden, prüfen, bauen",
       "beschreibung": "Skripte finden, bauen und prüfen: Skript-Bibliothek mit Stick, Vorlagen, Audit-Kit Check für vorhandene Skripte und Audit-Kit Architekt für neue Automatisierungen.",
       "worte": ["skripte", "audit", "automatisierung", "macos"],
-      "mcp": { "skripte": "scripts/skripte-mcp.sh" }
+      "farbe": "#0F766E",
+      "mcp": { "skripte": "scripts/skripte-mcp.sh" },
+      "startsaetze": [
+        "Such mir ein Skript. Frag mich, was es tun soll.",
+        "Prüf die Skripte in einem Ordner auf Fehler und Gefahren. Frag mich nach dem Ordner.",
+        "Schau dir meinen Projektordner an und schlag vor, was sich automatisieren lässt."
+      ]
     }
   ]
 }

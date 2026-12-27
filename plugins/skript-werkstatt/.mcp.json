@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "skripte": {
-      "command": "${CLAUDE_PLUGIN_ROOT}/scripts/skripte-mcp.sh",
-      "args": []
-    }
-  }
-}
