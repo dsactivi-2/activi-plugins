@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "name": "activi-voice",
+      "beschreibung": "Bauen, prüfen und erweitern: Activi Agent Builder, Activi Voice V3 und A.V.I. Mit Start-Check, Befehlen, Fehlersuche und Ausbau-Plan für LiveKit-Voice-Agenten.",
+      "worte": ["voice", "livekit", "gpt-live", "telefon", "agent"]
+    },
+    {
+      "name": "skript-werkstatt",
+      "beschreibung": "Skripte finden, bauen und prüfen: Skript-Bibliothek mit Stick, Vorlagen, Audit-Kit Check für vorhandene Skripte und Audit-Kit Architekt für neue Automatisierungen.",
+      "worte": ["skripte", "audit", "automatisierung", "macos"],
+      "mcp": { "skripte": "scripts/skripte-mcp.sh" }
+    }
+  ]
+}

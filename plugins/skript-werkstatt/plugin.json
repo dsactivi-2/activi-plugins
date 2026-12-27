@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "skript-werkstatt",
+  "version": "1.0.0",
+  "description": "Skripte finden, bauen und prüfen: Skript-Bibliothek mit Stick, Vorlagen, Audit-Kit Check für vorhandene Skripte und Audit-Kit Architekt für neue Automatisierungen.",
+  "author": {
+    "name": "Activi"
+  },
+  "keywords": [
+    "skripte",
+    "audit",
+    "automatisierung",
+    "macos"
+  ]
+}

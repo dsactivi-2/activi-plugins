@@ -1,0 +1,10 @@
+{
+  "name": "activi-voice",
+  "version": "1.0.0",
+  "description": "Bauen, prüfen und erweitern: Activi Agent Builder, Activi Voice V3 und A.V.I. Mit Start-Check, Befehlen, Fehlersuche und Ausbau-Plan für LiveKit-Voice-Agenten.",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./opencode.js"
+  }
+}

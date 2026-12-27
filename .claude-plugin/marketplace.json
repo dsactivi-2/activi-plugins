@@ -1,0 +1,21 @@
+{
+  "name": "activi-plugins",
+  "owner": {
+    "name": "Activi"
+  },
+  "metadata": {
+    "description": "Voice-Agenten bauen und Skripte in Ordnung halten"
+  },
+  "plugins": [
+    {
+      "name": "activi-voice",
+      "source": "./plugins/activi-voice",
+      "description": "Bauen, prüfen und erweitern: Activi Agent Builder, Activi Voice V3 und A.V.I. Mit Start-Check, Befehlen, Fehlersuche und Ausbau-Plan für LiveKit-Voice-Agenten."
+    },
+    {
+      "name": "skript-werkstatt",
+      "source": "./plugins/skript-werkstatt",
+      "description": "Skripte finden, bauen und prüfen: Skript-Bibliothek mit Stick, Vorlagen, Audit-Kit Check für vorhandene Skripte und Audit-Kit Architekt für neue Automatisierungen."
+    }
+  ]
+}
