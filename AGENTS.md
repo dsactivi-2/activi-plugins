@@ -27,6 +27,8 @@ Programme: `claude`, `codex`, `hermes`, `opencode`. Das Format von `programme/` 
 - Agent Builder und A.V.I. bleiben getrennte Projekte. Kalender ist Google. Beides hat der Nutzer entschieden.
 - Online stellen, anrufen, Nummern kaufen, `git push`: nur mit seinem Ja. Das steht in jedem Skill, der dorthin führt.
 
+Sagt der Nutzer „pfleg das gemeinsame Wissen“, nach `wissen/PFLEGE.md` vorgehen.
+
 ## Einrichter je Programm
 
 `einrichten.command` holt den letzten gespeicherten Stand nach `~/.local/share/activi-plugins/stand` und ruft von dort je Programm
