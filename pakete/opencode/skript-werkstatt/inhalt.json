@@ -1,0 +1,63 @@
+{
+  "kennung": "skript-werkstatt 2.0.0 4301e65b170c",
+  "id": "skript-werkstatt",
+  "version": "2.0.0",
+  "skills": [
+    {
+      "id": "audit-kit-architekt",
+      "beschreibung": "Audit-Kit Architekt – analysiert einen Projektordner, ein Programm oder ein Werkzeug, für das es noch kein Skript gibt, schlägt lohnende Skripte und Automatisierungen vor (Nutzen, Aufwand, Risiko) und baut die ausgewählten. Verwenden bei „hier ist mein Projektordner, lass das Audit rüberlaufen“, „was kann ich hier automatisieren“, „welche Skripte lohnen sich“ oder „bau mir ein Skript für dieses Programm“.",
+      "datei": "./skills/audit-kit-architekt/SKILL.md",
+      "sha256": "6f8584aa8ffea2bc4249b0fa83e331329b0a540f81b4ce17e7805ba34759de93"
+    },
+    {
+      "id": "audit-kit-check",
+      "beschreibung": "Audit-Kit Check – prüft vorhandene Skripte in einem Ordner auf Schreibfehler, Zugangsdaten, gefährliche Befehle und schwache Stellen und schreibt einen Bericht mit Ampel und Verbesserungen. Verwenden bei „prüf meine Skripte“, „Audit für diesen Ordner“, „ist dieses Skript gefährlich“ oder nach dem Bau eines neuen Skripts. Gibt es noch keine Skripte, stattdessen audit-kit-architekt nehmen.",
+      "datei": "./skills/audit-kit-check/SKILL.md",
+      "sha256": "05d50afeb245b7b561200e2cca7a0f8db6ca33a781a030875a134b0f19b1dfb1"
+    },
+    {
+      "id": "skript-bibliothek",
+      "beschreibung": "Erklärt und bedient die Skript-Bibliothek auf diesem Mac und auf dem Stick „SKRIPTE“. Verwenden, wenn der Nutzer ein Skript sucht („such mir ein Skript, das …“), fragt, was ein Knopf in der Skript-Bibliothek macht („was passiert, wenn ich auf Löschen drücke?“), oder Hilfe bei Sichern, Stick, Alias, Versionen, Testen oder Umzug auf einen neuen Mac braucht.",
+      "datei": "./skills/skript-bibliothek/SKILL.md",
+      "sha256": "4d761ae3b32ddf0b8293804c4f0a272b2caf996cc966dcb7c7e4c1ddf9e54bb2"
+    },
+    {
+      "id": "skripte-bauen",
+      "beschreibung": "Baut und verbessert kleine Skripte nach festen Regeln – Vorlagen für Shell und Python, Vorschau vor dem Löschen, verständliche Meldungen, Zugangsdaten im Schlüsselbund, Tests, Ablage in der Skript-Bibliothek. Verwenden bei „schreib mir ein Skript, das …“, „mach das Skript besser“ oder wenn viele kleine Skripte ordentlich werden sollen.",
+      "datei": "./skills/skripte-bauen/SKILL.md",
+      "sha256": "e09525feb97d748cd95578f06d48413bb8ecff9eb476d65602dcf67846fae013"
+    }
+  ],
+  "befehle": [
+    {
+      "name": "skript-suchen",
+      "beschreibung": "Skripte: ein Skript auf diesem Mac finden",
+      "skill": "skript-bibliothek",
+      "text": "Such mir nach dem angehängten Skill ein Skript. Steht unten nicht, was es tun soll, frag mich zuerst danach."
+    },
+    {
+      "name": "skript-neu",
+      "beschreibung": "Skripte: ein neues Skript bauen oder eines verbessern",
+      "skill": "skripte-bauen",
+      "text": "Bau mir nach dem angehängten Skill ein Skript. Steht unten nicht, was es tun soll, frag mich zuerst danach."
+    },
+    {
+      "name": "skripte-pruefen",
+      "beschreibung": "Skripte: vorhandene Skripte auf Fehler und Gefahren prüfen",
+      "skill": "audit-kit-check",
+      "text": "Prüf nach dem angehängten Skill die Skripte. Steht unten kein Ordner und kein Skript, frag mich zuerst danach."
+    },
+    {
+      "name": "automatisieren",
+      "beschreibung": "Skripte: Projektordner oder Programm ansehen und Automatisierungen vorschlagen",
+      "skill": "audit-kit-architekt",
+      "text": "Schau dir nach dem angehängten Skill an, was sich automatisieren lässt. Steht unten kein Ordner und kein Programm, frag mich zuerst danach."
+    }
+  ],
+  "mcp": [
+    {
+      "name": "skripte",
+      "datei": "./scripts/skripte-mcp.sh"
+    }
+  ]
+}

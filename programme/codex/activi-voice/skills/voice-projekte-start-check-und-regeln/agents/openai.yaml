@@ -1,0 +1,4 @@
+interface:
+  display_name: "Start-Check und Regeln"
+  short_description: "Prüft den Mac und zeigt die drei Voice-Projekte"
+  default_prompt: "Mach mit $activi-voice:voice-projekte-start-check-und-regeln den Start-Check und sag mir, was fehlt."

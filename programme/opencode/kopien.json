@@ -1,0 +1,37 @@
+{
+  "activi-voice": {
+    "skills/activi-voice/references/regeln.md": "wissen/voice/alle/regeln.md",
+    "skills/activi-voice/references/projekte.md": "wissen/voice/alle/projekte.md",
+    "skills/activi-voice/references/erfahrungen.md": "wissen/voice/alle/erfahrungen.md",
+    "skills/activi-voice/scripts/start-check.sh": "scripts/start-check.sh",
+    "skills/activi-voice/scripts/code-holen.sh": "scripts/code-holen.sh",
+    "skills/activi-voice/scripts/pruefen.sh": "scripts/pruefen.sh",
+    "skills/activi-voice/scripts/orte.sh": "scripts/orte.sh",
+    "skills/activi-voice/scripts/probe-agent.py": "scripts/probe-agent.py",
+    "skills/activi-voice/scripts/angaben-beispiel.json": "assets/angaben-beispiel.json",
+    "skills/agent-builder/references/agent-builder.md": ["wissen/voice/agent-builder/aufbau.md", "wissen/voice/agent-builder/entscheidungen.md"],
+    "skills/avi/references/avi.md": ["wissen/voice/avi/aufbau.md", "wissen/voice/avi/entscheidungen.md"],
+    "skills/voice-agent-bauen/references/firmen-agent.md": "wissen/voice/alle/firmen-agent.md",
+    "skills/voice-agent-bauen/assets/angaben-beispiel.json": "assets/angaben-beispiel.json",
+    "skills/voice-ausbau/references/ausbau.md": "wissen/voice/alle/ausbau.md",
+    "skills/voice-ausbau/references/kalender.md": "wissen/voice/alle/kalender.md",
+    "skills/voice-ausbau/references/telefon.md": "wissen/voice/alle/telefon.md",
+    "skills/voice-fehlersuche/references/fehlerbilder.md": "wissen/voice/alle/fehlerbilder.md",
+    "skills/voice-v3/references/voice-v3.md": ["wissen/voice/voice-v3/aufbau.md", "wissen/voice/voice-v3/entscheidungen.md"],
+    "skills/activi-voice/scripts/merken.py": "wissen/merken.py"
+  },
+  "skript-werkstatt": {
+    "scripts/skripte-mcp.sh": "scripts/skripte-mcp.sh",
+    "skills/audit-kit-architekt/references/vorschlaege.md": "wissen/skripte/audit-kit/vorschlaege.md",
+    "skills/audit-kit-architekt/scripts/analyse.py": "scripts/analyse.py",
+    "skills/audit-kit-architekt/scripts/verlauf.py": "scripts/verlauf.py",
+    "skills/audit-kit-check/references/check-bericht.md": "wissen/skripte/audit-kit/check-bericht.md",
+    "skills/audit-kit-check/scripts/check.py": "scripts/check.py",
+    "skills/skript-bibliothek/references/knoepfe.md": "wissen/skripte/skript-bibliothek/knoepfe.md",
+    "skills/skript-bibliothek/references/stick.md": ["wissen/skripte/skript-bibliothek/stick.md", "wissen/skripte/skript-bibliothek/entscheidungen.md"],
+    "skills/skripte-bauen/references/skript-regeln.md": "wissen/skripte/alle/skript-regeln.md",
+    "skills/skripte-bauen/assets/vorlage.sh": "assets/vorlage.sh",
+    "skills/skripte-bauen/assets/vorlage.py": "assets/vorlage.py",
+    "skills/skript-bibliothek/scripts/merken.py": "wissen/merken.py"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Voice-Agent für eine Firma"
+  short_description: "Fragt alles ab und baut einen fertigen Voice-Agenten"
+  default_prompt: "Bau mit $activi-voice:voice-agent-fuer-firma-bauen einen Voice-Agenten für eine Firma. Frag mich, was du wissen musst."

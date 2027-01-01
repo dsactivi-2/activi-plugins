@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Builder ändern"
+  short_description: "Neue Funktionen und Fehler im Activi Agent Builder"
+  default_prompt: "Ändere mit $activi-voice:activi-agent-builder-aendern etwas am Activi Agent Builder. Frag mich, was."

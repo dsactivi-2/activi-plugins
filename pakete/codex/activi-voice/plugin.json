@@ -1,0 +1,43 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "activi-voice",
+  "version": "2.0.0",
+  "description": "Bauen, prüfen und erweitern: Activi Agent Builder, Activi Voice V3 und A.V.I. Mit Start-Check, Fehlersuche und Ausbau-Plan für LiveKit-Voice-Agenten.",
+  "author": {
+    "name": "Activi"
+  },
+  "keywords": [
+    "voice",
+    "livekit",
+    "gpt-live",
+    "telefon",
+    "agent"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Activi Voice",
+        "shortDescription": "Voice-Agenten bauen und prüfen",
+        "longDescription": "Bauen, prüfen und erweitern: Activi Agent Builder, Activi Voice V3 und A.V.I. Mit Start-Check, Fehlersuche und Ausbau-Plan für LiveKit-Voice-Agenten.",
+        "developerName": "Activi",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "defaultPrompt": [
+          "Mach den Start-Check für Activi Voice und sag mir, was fehlt.",
+          "Bau mir einen Voice-Agenten für eine Firma. Frag mich, was du wissen musst.",
+          "Mein Voice-Agent macht nicht, was er soll. Finde den Fehler."
+        ],
+        "brandColor": "#2563EB",
+        "composerIcon": "./assets/logo.png",
+        "composerIconDark": "./assets/logo-dark.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo-dark.png"
+      },
+      "onboardingSkill": "./skills/voice-projekte-start-check-und-regeln/SKILL.md",
+      "requires_local_executor": true
+    }
+  }
+}

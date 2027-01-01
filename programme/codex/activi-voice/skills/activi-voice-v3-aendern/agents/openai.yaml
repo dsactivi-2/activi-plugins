@@ -1,0 +1,4 @@
+interface:
+  display_name: "Activi Voice V3 ändern"
+  short_description: "Die Vorführ-App prüfen, ändern und neu bauen"
+  default_prompt: "Ändere mit $activi-voice:activi-voice-v3-aendern etwas an Activi Voice V3. Frag mich, was."

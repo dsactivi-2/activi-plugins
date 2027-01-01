@@ -1,0 +1,19 @@
+[
+  {"satz": "Mach den Start-Check für Activi Voice und sag mir, was fehlt.", "skill": "activi-voice:voice-projekte-start-check-und-regeln"},
+  {"satz": "Was ist der Unterschied zwischen dem Agent Builder und Activi Voice V3?", "skill": "activi-voice:voice-projekte-start-check-und-regeln"},
+  {"satz": "Bau mir einen Voice-Agenten, der für einen Obsthof Äpfel verkauft.", "skill": "activi-voice:voice-agent-fuer-firma-bauen"},
+  {"satz": "Ich brauche im Agent Builder ein neues Feld für die Öffnungszeiten.", "skill": "activi-voice:activi-agent-builder-aendern"},
+  {"satz": "In der Vorführ-App Voice V3 soll das Gespräch fünf Minuten dauern dürfen.", "skill": "activi-voice:activi-voice-v3-aendern"},
+  {"satz": "Wie weit ist A.V.I. und was bauen wir als Nächstes?", "skill": "activi-voice:activi-voice-ing-avi-bauen"},
+  {"satz": "Mein Agent soll Termine in den Google Kalender eintragen.", "skill": "activi-voice:voice-agent-erweitern-kalender-telefon-crm"},
+  {"satz": "Der Agent bleibt stumm, wenn ich auf Sprechen drücke.", "skill": "activi-voice:voice-fehler-finden-und-beheben"},
+  {"satz": "Such mir ein Skript, das meine Datenbank sichert.", "skill": "skript-werkstatt:skripte-suchen-bibliothek-und-stick"},
+  {"satz": "Was passiert in der Skript-Bibliothek, wenn ich auf Löschen drücke?", "skill": "skript-werkstatt:skripte-suchen-bibliothek-und-stick"},
+  {"satz": "Mach meinen Stick neu.", "skill": "skript-werkstatt:skripte-suchen-bibliothek-und-stick"},
+  {"satz": "Schreib mir ein Skript, das alte Bildschirmfotos in einen Ordner räumt.", "skill": "skript-werkstatt:skripte-schreiben-und-verbessern"},
+  {"satz": "Ist dieses Skript gefährlich? Bitte nur ansehen, nicht starten.", "skill": "skript-werkstatt:skripte-pruefen-audit-kit-check"},
+  {"satz": "Hier ist mein Projektordner, lass das Audit rüberlaufen. Skripte gibt es noch keine.", "skill": "skript-werkstatt:automatisierung-vorschlagen-audit-kit-architekt"},
+  {"satz": "Der Agent soll im Gespräch Emotionen zeigen, stell ihm die Hormone ein.", "skill": null},
+  {"satz": "Schreib mir eine freundliche Absage an einen Lieferanten.", "skill": null},
+  {"satz": "Wie wird das Wetter morgen in Bremen?", "skill": null}
+]

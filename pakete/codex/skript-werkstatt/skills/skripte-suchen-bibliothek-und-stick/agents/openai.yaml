@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skripte suchen, Bibliothek, Stick"
+  short_description: "Findet Skripte und erklärt Knöpfe und Stick"
+  default_prompt: "Such mit $skript-werkstatt:skripte-suchen-bibliothek-und-stick ein Skript. Frag mich, was es tun soll."

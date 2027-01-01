@@ -1,0 +1,19 @@
+[
+  { "satz": "Mach den Start-Check für Activi Voice und sag mir, was fehlt.", "skill": "activi-voice" },
+  { "satz": "Was ist eigentlich der Unterschied zwischen Activi Voice V3 und dem Agent Builder?", "skill": "activi-voice" },
+  { "satz": "Bau in den Agent Builder ein neues Feld für die Öffnungszeiten ein.", "skill": "agent-builder" },
+  { "satz": "Bau mir einen Voice-Agenten für den Obsthof Müller, er soll Äpfel verkaufen.", "skill": "voice-agent-bauen" },
+  { "satz": "Die Voice-Demo soll beim Start eine andere Begrüßungsseite zeigen.", "skill": "voice-v3" },
+  { "satz": "Fang mit der ersten Stufe von Activi Voice Ing an.", "skill": "avi" },
+  { "satz": "Lina bleibt stumm, woran liegt das?", "skill": "voice-fehlersuche" },
+  { "satz": "Der Agent legt auf, bevor er sich verabschiedet hat.", "skill": "voice-fehlersuche" },
+  { "satz": "Mein Agent soll Termine in Google Kalender buchen. Was brauchen wir dafür?", "skill": "voice-ausbau" },
+  { "satz": "Such mir ein Skript, das Rechnungen sortiert.", "skill": "skript-bibliothek" },
+  { "satz": "Was passiert, wenn ich in der Skript-Bibliothek auf Löschen drücke?", "skill": "skript-bibliothek" },
+  { "satz": "Ist dieses Skript gefährlich? Es liegt auf meinem Schreibtisch.", "skill": "audit-kit-check" },
+  { "satz": "Hier ist mein Projektordner. Was kann ich darin automatisieren?", "skill": "audit-kit-architekt" },
+  { "satz": "Schreib mir ein Skript, das alle Bilder in einem Ordner verkleinert.", "skill": "skripte-bauen" },
+  { "satz": "Schreib mir ein Gesprächsskript für den Telefonverkauf.", "skill": null },
+  { "satz": "Welche Termine habe ich morgen in meinem Kalender?", "skill": null },
+  { "satz": "Schreib mir eine freundliche Absage für eine Einladung.", "skill": null }
+]

@@ -1,0 +1,18 @@
+{
+  "name": "activi-voice",
+  "displayName": "Activi Voice",
+  "version": "2.0.0",
+  "description": "Bauen, prüfen und erweitern: Activi Agent Builder, Activi Voice V3 und A.V.I. Mit Start-Check, Fehlersuche und Ausbau-Plan für LiveKit-Voice-Agenten.",
+  "author": {
+    "name": "Activi"
+  },
+  "repository": "https://github.com/dsactivi-2/activi-plugins",
+  "license": "UNLICENSED",
+  "keywords": [
+    "voice",
+    "livekit",
+    "gpt-live",
+    "telefon",
+    "agent"
+  ]
+}

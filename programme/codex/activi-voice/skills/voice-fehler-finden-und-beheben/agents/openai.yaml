@@ -1,0 +1,4 @@
+interface:
+  display_name: "Voice-Fehler finden"
+  short_description: "Stumm, Echo, legt auf, App startet nicht"
+  default_prompt: "Finde mit $activi-voice:voice-fehler-finden-und-beheben heraus, warum mein Voice-Agent nicht tut, was er soll."

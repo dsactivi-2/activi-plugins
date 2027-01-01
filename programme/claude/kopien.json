@@ -1,0 +1,30 @@
+{
+  "activi-voice": {
+    "skills/agent-builder-v3-avi-aendern-und-start-check/references/regeln.md": "wissen/voice/alle/regeln.md",
+    "skills/agent-builder-v3-avi-aendern-und-start-check/references/agent-builder.md": ["wissen/voice/agent-builder/aufbau.md", "wissen/voice/agent-builder/entscheidungen.md"],
+    "skills/agent-builder-v3-avi-aendern-und-start-check/references/voice-v3.md": ["wissen/voice/voice-v3/aufbau.md", "wissen/voice/voice-v3/entscheidungen.md"],
+    "skills/agent-builder-v3-avi-aendern-und-start-check/references/avi.md": ["wissen/voice/avi/aufbau.md", "wissen/voice/avi/entscheidungen.md"],
+    "skills/agent-builder-v3-avi-aendern-und-start-check/scripts/orte.sh": "scripts/orte.sh",
+    "skills/agent-builder-v3-avi-aendern-und-start-check/scripts/start-check.sh": "scripts/start-check.sh",
+    "skills/agent-builder-v3-avi-aendern-und-start-check/scripts/code-holen.sh": "scripts/code-holen.sh",
+    "skills/agent-builder-v3-avi-aendern-und-start-check/scripts/pruefen.sh": "scripts/pruefen.sh",
+    "skills/agent-builder-v3-avi-aendern-und-start-check/scripts/probe-agent.py": "scripts/probe-agent.py",
+    "skills/agent-builder-v3-avi-aendern-und-start-check/scripts/angaben-beispiel.json": "assets/angaben-beispiel.json",
+    "skills/voice-agent-fuer-firma-bauen/assets/angaben-beispiel.json": "assets/angaben-beispiel.json",
+    "skills/voice-agent-erweitern-kalender-telefon-crm/references/kalender.md": "wissen/voice/alle/kalender.md",
+    "skills/voice-agent-erweitern-kalender-telefon-crm/references/telefon.md": "wissen/voice/alle/telefon.md",
+    "skills/voice-fehler-finden-und-beheben/references/erfahrungen.md": "wissen/voice/alle/erfahrungen.md",
+    "skills/agent-builder-v3-avi-aendern-und-start-check/scripts/merken.py": "wissen/merken.py"
+  },
+  "skript-werkstatt": {
+    "scripts/skripte-mcp.sh": "scripts/skripte-mcp.sh",
+    "skills/skripte-suchen-und-bibliothek-erklaeren/references/knoepfe.md": "wissen/skripte/skript-bibliothek/knoepfe.md",
+    "skills/skripte-suchen-und-bibliothek-erklaeren/references/stick.md": ["wissen/skripte/skript-bibliothek/stick.md", "wissen/skripte/skript-bibliothek/entscheidungen.md"],
+    "skills/skripte-schreiben-und-verbessern/assets/vorlage.sh": "assets/vorlage.sh",
+    "skills/skripte-schreiben-und-verbessern/assets/vorlage.py": "assets/vorlage.py",
+    "skills/skripte-pruefen-audit-kit-check/scripts/check.py": "scripts/check.py",
+    "skills/automatisierung-vorschlagen-audit-kit-architekt/scripts/analyse.py": "scripts/analyse.py",
+    "skills/automatisierung-vorschlagen-audit-kit-architekt/scripts/verlauf.py": "scripts/verlauf.py",
+    "skills/skripte-suchen-und-bibliothek-erklaeren/scripts/merken.py": "wissen/merken.py"
+  }
+}

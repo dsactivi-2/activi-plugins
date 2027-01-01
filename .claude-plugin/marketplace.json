@@ -9,12 +9,12 @@
   "plugins": [
     {
       "name": "activi-voice",
-      "source": "./plugins/activi-voice",
-      "description": "Bauen, prüfen und erweitern: Activi Agent Builder, Activi Voice V3 und A.V.I. Mit Start-Check, Befehlen, Fehlersuche und Ausbau-Plan für LiveKit-Voice-Agenten."
+      "source": "./pakete/claude/activi-voice",
+      "description": "Bauen, prüfen und erweitern: Activi Agent Builder, Activi Voice V3 und A.V.I. Mit Start-Check, Fehlersuche und Ausbau-Plan für LiveKit-Voice-Agenten."
     },
     {
       "name": "skript-werkstatt",
-      "source": "./plugins/skript-werkstatt",
+      "source": "./pakete/claude/skript-werkstatt",
       "description": "Skripte finden, bauen und prüfen: Skript-Bibliothek mit Stick, Vorlagen, Audit-Kit Check für vorhandene Skripte und Audit-Kit Architekt für neue Automatisierungen."
     }
   ]

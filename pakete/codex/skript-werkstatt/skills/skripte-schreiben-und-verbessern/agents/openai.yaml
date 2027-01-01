@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skripte schreiben"
+  short_description: "Schreibt und verbessert Skripte nach festen Regeln"
+  default_prompt: "Schreib mit $skript-werkstatt:skripte-schreiben-und-verbessern ein Skript. Frag mich, was es tun soll."

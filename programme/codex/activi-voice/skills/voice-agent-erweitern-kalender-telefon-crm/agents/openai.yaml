@@ -1,0 +1,4 @@
+interface:
+  display_name: "Voice-Agent erweitern"
+  short_description: "Kalender, Telefon, Weiterleitung, CRM und mehr"
+  default_prompt: "Zeig mir mit $activi-voice:voice-agent-erweitern-kalender-telefon-crm, was wir in meinen Voice-Agenten noch einbauen können."
